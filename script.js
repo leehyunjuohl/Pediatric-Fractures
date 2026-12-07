@@ -25,7 +25,7 @@ const questionBank = [
                 id: "1.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "1.3",
@@ -50,7 +50,7 @@ const questionBank = [
                 id: "2.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "2.3",
@@ -75,7 +75,7 @@ const questionBank = [
                 id: "3.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "3.3",
@@ -100,7 +100,7 @@ const questionBank = [
                 id: "4.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "4.3",
@@ -125,7 +125,7 @@ const questionBank = [
                 id: "5.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "5.3",
@@ -150,7 +150,7 @@ const questionBank = [
                 id: "6.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "6.3",
@@ -175,7 +175,7 @@ const questionBank = [
                 id: "7.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "7.3",
@@ -200,7 +200,7 @@ const questionBank = [
                 id: "8.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "8.3",
@@ -231,7 +231,7 @@ const questionBank = [
                 id: "9.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "9.3",
@@ -262,7 +262,7 @@ const questionBank = [
                 id: "10.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "10.3",
@@ -287,7 +287,7 @@ const questionBank = [
                 id: "11.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "11.3",
@@ -312,7 +312,7 @@ const questionBank = [
                 id: "12.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "12.3",
@@ -337,7 +337,7 @@ const questionBank = [
                 id: "13.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "13.3",
@@ -368,7 +368,7 @@ const questionBank = [
                 id: "14.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "14.3",
@@ -399,7 +399,7 @@ const questionBank = [
                 id: "15.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "15.3",
@@ -430,7 +430,7 @@ const questionBank = [
                 id: "16.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "16.3",
@@ -461,7 +461,7 @@ const questionBank = [
                 id: "17.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "17.3",
@@ -492,7 +492,7 @@ const questionBank = [
                 id: "18.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "18.3",
@@ -523,7 +523,7 @@ const questionBank = [
                 id: "19.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "19.3",
@@ -554,7 +554,7 @@ const questionBank = [
                 id: "20.2",
                 stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
                 multi: true,
-                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
+                choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting in the ED","Closed reduction and casting in the OR","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
                 id: "20.3",
