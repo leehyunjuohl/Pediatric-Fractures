@@ -23,7 +23,8 @@ const questionBank = [
             },
             {
                 id: "1.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -47,7 +48,8 @@ const questionBank = [
             },
             {
                 id: "2.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -71,7 +73,8 @@ const questionBank = [
             },
             {
                 id: "3.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -95,7 +98,8 @@ const questionBank = [
             },
             {
                 id: "4.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -119,7 +123,8 @@ const questionBank = [
             },
             {
                 id: "5.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -143,7 +148,8 @@ const questionBank = [
             },
             {
                 id: "6.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -167,7 +173,8 @@ const questionBank = [
             },
             {
                 id: "7.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -191,7 +198,8 @@ const questionBank = [
             },
             {
                 id: "8.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -221,7 +229,8 @@ const questionBank = [
             },
             {
                 id: "9.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -251,7 +260,8 @@ const questionBank = [
             },
             {
                 id: "10.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -275,7 +285,8 @@ const questionBank = [
             },
             {
                 id: "11.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -299,7 +310,8 @@ const questionBank = [
             },
             {
                 id: "12.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -323,7 +335,8 @@ const questionBank = [
             },
             {
                 id: "13.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -353,7 +366,8 @@ const questionBank = [
             },
             {
                 id: "14.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -383,7 +397,8 @@ const questionBank = [
             },
             {
                 id: "15.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -413,7 +428,8 @@ const questionBank = [
             },
             {
                 id: "16.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -443,7 +459,8 @@ const questionBank = [
             },
             {
                 id: "17.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -473,7 +490,8 @@ const questionBank = [
             },
             {
                 id: "18.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -503,7 +521,8 @@ const questionBank = [
             },
             {
                 id: "19.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -533,7 +552,8 @@ const questionBank = [
             },
             {
                 id: "20.2",
-                stem: "Based on the clinical history and imaging findings, which treatment options are acceptable for this fracture pattern?",
+                stem: "Based on the clinical history and imaging findings, what are the preferred treatment at your institution? (select all that apply).",
+                multi: true,
                 choices: ["Removable brace","Cast (no reduction)","Closed reduction and casting","Closed reduction in the OR and pinning","Open reduction and internal fixation"]
             },
             {
@@ -783,6 +803,63 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
     var grid = document.createElement("div");
     grid.className = "answer-grid";
 
+    function goToNext(answerGrid) {
+        var blocks = document.querySelectorAll(".sub-question-block");
+        var currentBlock = answerGrid.closest(".sub-question-block");
+        var blockIndex = Array.prototype.indexOf.call(blocks, currentBlock);
+        var nextBlock = blocks[blockIndex + 1];
+        if (nextBlock) {
+            setTimeout(function () {
+                nextBlock.scrollIntoView({ behavior: "smooth", block: "start" });
+            }, 200);
+        } else {
+            setTimeout(function () { handleNext(); }, 600);
+        }
+    }
+
+    if (q.multi) {
+        (function (questionId, choices, answerGrid) {
+            selectedAnswers[questionId] = [];
+            var continueBtn = document.createElement("button");
+            continueBtn.type = "button";
+            continueBtn.className = "primary-button multi-continue-button";
+            continueBtn.textContent = "Continue";
+            continueBtn.disabled = true;
+            continueBtn.style.opacity = "0.5";
+            continueBtn.style.marginTop = "16px";
+
+            for (var i = 0; i < choices.length; i++) {
+                (function (index) {
+                    var btn = document.createElement("button");
+                    btn.className = "answer-choice";
+                    btn.type = "button";
+                    btn.textContent = choices[index];
+                    btn.addEventListener("click", function () {
+                        var arr = selectedAnswers[questionId];
+                        var pos = arr.indexOf(index);
+                        if (pos === -1) {
+                            arr.push(index);
+                            btn.classList.add("selected");
+                        } else {
+                            arr.splice(pos, 1);
+                            btn.classList.remove("selected");
+                        }
+                        continueBtn.disabled = arr.length === 0;
+                        continueBtn.style.opacity = arr.length === 0 ? "0.5" : "1";
+                    });
+                    answerGrid.appendChild(btn);
+                })(i);
+            }
+            continueBtn.addEventListener("click", function () {
+                if (selectedAnswers[questionId].length === 0) { return; }
+                goToNext(answerGrid);
+            });
+            block.appendChild(grid);
+            block.appendChild(continueBtn);
+        })(q.id, q.choices, grid);
+        return block;
+    }
+
     (function (questionId, choices, answerGrid) {
         for (var i = 0; i < choices.length; i++) {
             (function (index) {
@@ -834,7 +911,8 @@ function handleNext() {
 
     if (isGrouped) {
         for (var i = 0; i < question.subQuestions.length; i++) {
-            if (selectedAnswers[question.subQuestions[i].id] === undefined) {
+            var sa = selectedAnswers[question.subQuestions[i].id];
+            if (sa === undefined || (Array.isArray(sa) && sa.length === 0)) {
                 return;
             }
         }
@@ -853,7 +931,10 @@ function handleNext() {
             surveyResponses.push({
                 presentedAs:    "Q" + presentedQuestionNumber + "." + (i + 1),
                 questionId:     sub.id,
-                selectedAnswer: sub.choices[selectedAnswers[sub.id]],
+                selectedAnswer: Array.isArray(selectedAnswers[sub.id])
+                                    ? selectedAnswers[sub.id].slice().sort(function (a, b) { return a - b; })
+                                        .map(function (k) { return sub.choices[k]; }).join("; ")
+                                    : sub.choices[selectedAnswers[sub.id]],
                 timeSeconds:    timeSeconds
             });
         }
