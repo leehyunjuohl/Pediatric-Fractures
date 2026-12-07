@@ -19,7 +19,7 @@ const questionBank = [
                 image: "images/10M.png",
                 context: "10-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "1.2",
@@ -44,7 +44,7 @@ const questionBank = [
                 image: "images/7M.png",
                 context: "7-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "2.2",
@@ -69,7 +69,7 @@ const questionBank = [
                 image: "images/8M.png",
                 context: "8-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "3.2",
@@ -94,7 +94,7 @@ const questionBank = [
                 image: "images/8M (2).png",
                 context: "7-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "4.2",
@@ -119,7 +119,7 @@ const questionBank = [
                 image: "images/12M.png",
                 context: "12-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "5.2",
@@ -144,7 +144,7 @@ const questionBank = [
                 image: "images/7M (2).png",
                 context: "7-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "6.2",
@@ -169,7 +169,7 @@ const questionBank = [
                 image: "images/9M.png",
                 context: "9-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "7.2",
@@ -194,7 +194,7 @@ const questionBank = [
                 image: "images/11F.png",
                 context: "11-YEAR OLD FEMALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "8.2",
@@ -225,7 +225,7 @@ const questionBank = [
                 image: "images/8M (3).png",
                 context: "8-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "9.2",
@@ -256,7 +256,7 @@ const questionBank = [
                 image: "images/5M.png",
                 context: "5-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "10.2",
@@ -281,7 +281,7 @@ const questionBank = [
                 image: "images/15M.png",
                 context: "15-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "11.2",
@@ -306,7 +306,7 @@ const questionBank = [
                 image: "images/6F (2).png",
                 context: "6-YEAR OLD FEMALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "12.2",
@@ -331,7 +331,7 @@ const questionBank = [
                 image: "images/15M (2).png",
                 context: "11-YEAR OLD FEMALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "13.2",
@@ -362,7 +362,7 @@ const questionBank = [
                 image: "images/5M (2).png",
                 context: "5-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "14.2",
@@ -393,7 +393,7 @@ const questionBank = [
                 image: "images/4M.png",
                 context: "4-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "15.2",
@@ -424,7 +424,7 @@ const questionBank = [
                 image: "images/7F.png",
                 context: "7-YEAR OLD FEMALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "16.2",
@@ -455,7 +455,7 @@ const questionBank = [
                 image: "images/12M (2).png",
                 context: "12-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "17.2",
@@ -486,7 +486,7 @@ const questionBank = [
                 image: "images/6F (3).png",
                 context: "6-YEAR OLD FEMALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "18.2",
@@ -517,7 +517,7 @@ const questionBank = [
                 image: "images/11M.png",
                 context: "11-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "19.2",
@@ -548,7 +548,7 @@ const questionBank = [
                 image: "images/4M (2).png",
                 context: "4-YEAR OLD MALE:",
                 stem: "Based on the imaging, how would you classify the distal radius fracture morphology?",
-                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
+                choices: ["Torus / Buckle fracture","Greenstick fracture","Non/minimally displaced Complete Fracture","Displaced Complete Fracture","Physeal Fracture (Salter-Harris)","No Acute Fracture Identified"]
             },
             {
                 id: "20.2",
