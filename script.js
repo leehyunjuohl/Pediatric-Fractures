@@ -721,7 +721,7 @@ function startSurvey() {
     currentQuestionIndex = 0;
     selectedAnswers = {};
     surveyResponses = [];
-    activeQuestions = shuffleArray(questionBank).slice(0, 10);
+    activeQuestions = questionBank.slice(); // PROOFREAD MODE: all questions, original order. For live: shuffleArray(questionBank).slice(0, 10)
     showPage("survey-question-page");
     renderQuestion();
 }
@@ -820,13 +820,7 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
     if (q.multi) {
         (function (questionId, choices, answerGrid) {
             selectedAnswers[questionId] = [];
-            var continueBtn = document.createElement("button");
-            continueBtn.type = "button";
-            continueBtn.className = "primary-button multi-continue-button";
-            continueBtn.textContent = "Continue";
-            continueBtn.disabled = true;
-            continueBtn.style.opacity = "0.5";
-            continueBtn.style.marginTop = "16px";
+            var advanceTimer = null;
 
             for (var i = 0; i < choices.length; i++) {
                 (function (index) {
@@ -844,18 +838,17 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
                             arr.splice(pos, 1);
                             btn.classList.remove("selected");
                         }
-                        continueBtn.disabled = arr.length === 0;
-                        continueBtn.style.opacity = arr.length === 0 ? "0.5" : "1";
+                        clearTimeout(advanceTimer);
+                        if (arr.length > 0) {
+                            advanceTimer = setTimeout(function () {
+                                goToNext(answerGrid);
+                            }, 1500);
+                        }
                     });
                     answerGrid.appendChild(btn);
                 })(i);
             }
-            continueBtn.addEventListener("click", function () {
-                if (selectedAnswers[questionId].length === 0) { return; }
-                goToNext(answerGrid);
-            });
             block.appendChild(grid);
-            block.appendChild(continueBtn);
         })(q.id, q.choices, grid);
         return block;
     }
