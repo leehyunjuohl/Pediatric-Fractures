@@ -721,7 +721,7 @@ function startSurvey() {
     currentQuestionIndex = 0;
     selectedAnswers = {};
     surveyResponses = [];
-    activeQuestions = questionBank.slice(); // PROOFREAD MODE: all questions, original order. For live: shuffleArray(questionBank).slice(0, 10)
+    activeQuestions = shuffleArray(questionBank).slice(0, 10);
     showPage("survey-question-page");
     renderQuestion();
 }
