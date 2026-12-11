@@ -578,6 +578,9 @@ const questionBank = [
 // GLOBAL STATE
 // =====================================================
 
+// Delay (ms) before auto-scrolling/advancing after an answer. Same everywhere.
+var AUTO_SCROLL_DELAY = 800;
+
 var currentQuestionIndex = 0;
 var selectedAnswers = {};
 var questionStartTime = null;
@@ -787,7 +790,18 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
 
     var stem = document.createElement("p");
     stem.className = "question-stem";
-    stem.textContent = q.stem;
+    var marker = "(select all that apply)";
+    var markerPos = q.stem.indexOf(marker);
+    if (markerPos !== -1) {
+        stem.appendChild(document.createTextNode(q.stem.slice(0, markerPos)));
+        var emphasis = document.createElement("strong");
+        emphasis.style.textDecoration = "underline";
+        emphasis.textContent = marker;
+        stem.appendChild(emphasis);
+        stem.appendChild(document.createTextNode(q.stem.slice(markerPos + marker.length)));
+    } else {
+        stem.textContent = q.stem;
+    }
     block.appendChild(stem);
 
     if (q.image) {
@@ -809,11 +823,9 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
         var blockIndex = Array.prototype.indexOf.call(blocks, currentBlock);
         var nextBlock = blocks[blockIndex + 1];
         if (nextBlock) {
-            setTimeout(function () {
-                nextBlock.scrollIntoView({ behavior: "smooth", block: "start" });
-            }, 200);
+            nextBlock.scrollIntoView({ behavior: "smooth", block: "start" });
         } else {
-            setTimeout(function () { handleNext(); }, 600);
+            handleNext();
         }
     }
 
@@ -842,7 +854,7 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
                         if (arr.length > 0) {
                             advanceTimer = setTimeout(function () {
                                 goToNext(answerGrid);
-                            }, 1500);
+                            }, AUTO_SCROLL_DELAY);
                         }
                     });
                     answerGrid.appendChild(btn);
@@ -873,15 +885,9 @@ function buildBlock(q, showLabel, questionNumber, subNumber) {
                     var blockIndex = Array.prototype.indexOf.call(blocks, currentBlock);
                     var nextBlock = blocks[blockIndex + 1];
 
-                    if (nextBlock) {
-                        setTimeout(function () {
-                            nextBlock.scrollIntoView({ behavior: "smooth", block: "start" });
-                        }, 200);
-                    } else {
-                        setTimeout(function () {
-                            handleNext();
-                        }, 600);
-                    }
+                    setTimeout(function () {
+                        goToNext(answerGrid);
+                    }, AUTO_SCROLL_DELAY);
                 });
                 answerGrid.appendChild(btn);
             })(i);
